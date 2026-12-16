@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.0.2-mod4",
-  "apkUrl": "https://aka.doubaocdn.com/s/E0U3PzqWmK",
+  "versionCode": 7,
+  "versionName": "0.0.2-mod5",
+  "apkUrl": "https://aka.doubaocdn.com/s/c5jqlMsdea",
   "size": 38344767,
-  "changelog": "v0.0.2-mod4：修复“调起安装失败”——PackageInstaller 会话异常时自动回退，把安装包另存到手机「下载」目录并用系统安装器打开；失败原因写入日志。含 mod3 的 9097 远程守护接口与设置弹窗修复。"
+  "changelog": "v0.0.2-mod5：修复小窗模式下启动时把抖音拉回全屏/退房——小窗 OCR 与福袋图标识别自动放大重识别；放宽前台判定；小窗文字读空时重试识别而不再触发重启抖音。同时修复福袋图标命中后点击位置偏移打不开详情的问题。含 mod4 安装回退、mod3 9097 远程守护接口。"
 }
