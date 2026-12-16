@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.0.2-mod3",
-  "apkUrl": "https://aka.doubaocdn.com/s/XU9pPAwSqx",
-  "size": 38340671,
-  "changelog": "v0.0.2-mod3：新增远程守护 HTTP 接口（端口 9097，可读 status/log/screen）；弹窗改用无障碍浮层，修复设置打不开。"
+  "versionCode": 6,
+  "versionName": "0.0.2-mod4",
+  "apkUrl": "https://aka.doubaocdn.com/s/E0U3PzqWmK",
+  "size": 38344767,
+  "changelog": "v0.0.2-mod4：修复“调起安装失败”——PackageInstaller 会话异常时自动回退，把安装包另存到手机「下载」目录并用系统安装器打开；失败原因写入日志。含 mod3 的 9097 远程守护接口与设置弹窗修复。"
 }
