@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "0.0.2-mod2",
+  "apkUrl": "https://aka.doubaocdn.com/s/h2dD7KP9Uv",
+  "size": 38328383,
+  "changelog": "v0.0.2-mod2：内置默认更新源（GitHub raw，jsDelivr 兜底），不再需要手工填写更新源地址；修复更新检查链路。"
+}
